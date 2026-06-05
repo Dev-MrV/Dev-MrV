@@ -9,7 +9,7 @@
 
 <!-- Profile Views & Followers -->
 <p>
-  <img src="https://komarev.com/ghpvc/?username=Dev-MrV&style=for-the-badge&color=0A66C2&label=PROFILE+VIEWS" />
+  
   <img src="https://img.shields.io/github/followers/Dev-MrV?style=for-the-badge&color=0A66C2&labelColor=0d1117&logo=github&label=FOLLOWERS" />
 </p>
 
