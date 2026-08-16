@@ -9,7 +9,6 @@
 
 <!-- Profile Views & Followers -->
 <p>
-  
   <img src="https://img.shields.io/github/followers/Dev-MrV?style=for-the-badge&color=0A66C2&labelColor=0d1117&logo=github&label=FOLLOWERS" />
 </p>
 
@@ -21,16 +20,16 @@
 
 ## 🧠 About Me
 
-I design and build AI-powered applications with a focus on real-world impact.  
-My work combines Machine Learning, Computer Vision, and modern mobile development using Flutter.
+I design and build AI-powered applications with a focus on real-world impact.
+My work combines Machine Learning, Computer Vision, Retrieval-Augmented Generation, and modern mobile development using Flutter.
 
 <table>
 <tr>
 <td>
 
-- 🤖 **AI Systems** — ML, CV, NLP
+- 🤖 **AI Systems** — ML, CV, NLP, RAG/LangGraph
 - 📱 **Cross-platform apps** — Flutter
-- 🌐 **Scalable backends** — Node.js
+- 🌐 **Scalable backends** — Node.js, FastAPI
 - ⚡ **Production-ready**, clean, performant solutions
 
 </td>
@@ -39,6 +38,7 @@ My work combines Machine Learning, Computer Vision, and modern mobile developmen
 ![Python](https://img.shields.io/badge/Python-Expert-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-Expert-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![AI/ML](https://img.shields.io/badge/AI%2FML-Specialist-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-Proficient-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-Proficient-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
 </td>
@@ -49,14 +49,37 @@ My work combines Machine Learning, Computer Vision, and modern mobile developmen
 
 ## 🚀 Selected Projects
 
-### 🚗 AI Road Accident Detection
-[![Repo](https://img.shields.io/badge/GitHub-Ai__Road__Accident__Detection-181717?style=for-the-badge&logo=github)](https://github.com/Dev-MrV/Ai_Road_Accident_Detection)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Computer Vision](https://img.shields.io/badge/Computer_Vision-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+### 💻 Collaborative Code Editor
+[![Repo](https://img.shields.io/badge/GitHub-Collaborative__Code__Editor-181717?style=for-the-badge&logo=github)](https://github.com/Dev-MrV/Collaborative_Code_Editor)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Yjs](https://img.shields.io/badge/Yjs%20%2F%20CRDT-010101?style=flat-square)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=flat-square)
 
-> Real-time accident detection system using Computer Vision to identify incidents from video streams and enable faster emergency response.
+> Real-time collaborative code editor supporting concurrent multi-user editing, using Yjs (CRDT) and WebSockets for conflict-free state synchronization, with syntax highlighting and multi-cursor support.
+
+---
+
+### 🔍 Enterprise Advanced CRAG Platform
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-success?style=flat-square)
+
+> Enterprise-grade Corrective Retrieval-Augmented Generation (CRAG) platform with semantic search, retrieval validation, and citation-based responses — integrating FastAPI, LangGraph, and Ollama with MongoDB Vector Search for automated document ingestion and optimized retrieval.
+
+---
+
+### 🚗 AI Road Accident Detection
+[![Repo](https://img.shields.io/badge/GitHub-Ai__Road__Accident__Detection-181717?style=for-the-badge&logo=github)](https://github.com/Dev-MrV/Ai_Road_Accident_Detection)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Google Maps API](https://img.shields.io/badge/Google_Maps_API-4285F4?style=flat-square&logo=googlemaps&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-success?style=flat-square)
+
+> AI-powered accident detection app for live incident monitoring and rapid emergency response — integrates Google Maps API to locate incidents, identify nearby medical facilities, and automate emergency alert broadcasting.
 
 ---
 
@@ -74,24 +97,10 @@ My work combines Machine Learning, Computer Vision, and modern mobile developmen
 ### 🤖 Flutter AI Chatbot
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=flat-square)
 
-> Cross-platform chatbot application built with Flutter + Node.js, designed for intelligent, real-time conversations.
-
----
-
-### 💻 Collaborative Code Editor
-[![Repo](https://img.shields.io/badge/GitHub-Collaborative__Code__Editor-181717?style=for-the-badge&logo=github)](https://github.com/Dev-MrV/Collaborative_Code_Editor)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Active-success?style=flat-square)
-
-> Real-time collaborative code editor built using React, Node.js, and Socket.io, enabling multiple users to code together simultaneously with synchronized editing and live collaboration features.
-
-> Real-time coding environment supporting multi-user collaboration with intelligent error insights.
+> Cross-platform AI chatbot built with Flutter and Dart, integrating external LLM APIs for real-time, context-aware conversations, with Firebase Authentication and Cloud Firestore for persistent chat history.
 
 ---
 
@@ -99,13 +108,43 @@ My work combines Machine Learning, Computer Vision, and modern mobile developmen
 [![Repo](https://img.shields.io/badge/GitHub-habit__tracker-181717?style=for-the-badge&logo=github)](https://github.com/Dev-MrV/habit_tracker)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Hive](https://img.shields.io/badge/Hive-FFB300?style=flat-square&logo=databricks&logoColor=white)
-![Google Drive](https://img.shields.io/badge/Google_Drive_Backup-4285F4?style=flat-square&logo=google-drive&logoColor=white)
-![Notifications](https://img.shields.io/badge/Notifications-FF7043?style=flat-square&logo=firebase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Offline First](https://img.shields.io/badge/Offline_First-4CAF50?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=flat-square)
 
-> A modern offline-first Habit Tracking mobile application built with Flutter that helps users build consistency, monitor progress, manage daily routines, and securely back up data to Google Drive.
+> Offline-first habit tracking app with daily streak counters, user analytics, dynamic progress visualization, and secure cloud backup/sync via Firebase and MongoDB.
+
+---
+
+### 📈 DeepQuant — Stock Price Prediction
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-success?style=flat-square)
+
+> LSTM neural network trained on historical market data and technical indicators to predict stock price movements, served via scalable FastAPI REST APIs for real-time forecasting and interactive frontend visualizations.
+
+---
+
+### 🎬 CinematicVerse — Movie Recommendation System
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-success?style=flat-square)
+
+> Content-based movie recommendation engine using TF-IDF vectorization and Cosine Similarity, deployed with scalable FastAPI APIs for rapid, personalized content retrieval.
+
+---
+
+### 🌐 AION Web Search Module — Voice-Accessible Sandboxed Search System
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![WPF](https://img.shields.io/badge/WPF%20(.NET%208)-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![UI Automation](https://img.shields.io/badge/UI_Automation-0A66C2?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Active-success?style=flat-square)
+
+> Privacy-first, sandboxed search module enforcing OS-level process isolation to block local data exfiltration and web downloads/execution — with a filter/rank/summarize pipeline behind a schema-validated IPC boundary, and a dual-mode WPF UI with full accessibility support for equally-weighted voice and keyboard/mouse use.
 
 ---
 
@@ -120,21 +159,26 @@ My work combines Machine Learning, Computer Vision, and modern mobile developmen
 ### AI / ML
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 
 ### Mobile & Frontend
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![WPF](https://img.shields.io/badge/WPF%20(.NET)-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 ### Backend & Database
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 ### Tools & DevOps
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -170,7 +214,8 @@ My work combines Machine Learning, Computer Vision, and modern mobile developmen
 
 | Focus Area | Status |
 |---|---|
-| 🔍 Advanced RAG-based AI systems | ![In Progress](https://img.shields.io/badge/In_Progress-0A66C2?style=flat-square) |
+| 🔍 Advanced RAG-based AI systems | ![Active](https://img.shields.io/badge/Active-success?style=flat-square) |
+| 🗣️ Voice-first, privacy-by-design accessibility systems | ![In Progress](https://img.shields.io/badge/In_Progress-0A66C2?style=flat-square) |
 | 📱 Scalable Flutter applications | ![Active](https://img.shields.io/badge/Active-success?style=flat-square) |
 | 🌍 AI solutions for real-world problems | ![Active](https://img.shields.io/badge/Active-success?style=flat-square) |
 
