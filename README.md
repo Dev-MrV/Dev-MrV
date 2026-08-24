@@ -193,8 +193,9 @@ My work combines Machine Learning, Computer Vision, Retrieval-Augmented Generati
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Dev-MrV&show_icons=true&hide_border=true&theme=github_dark&title_color=0A66C2&icon_color=0A66C2" />
-<img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Dev-MrV&layout=compact&hide_border=true&theme=github_dark&title_color=0A66C2" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Dev-MrV&show_icons=true&hide_border=true&theme=github_dark&title_color=0A66C2&icon_color=0A66C2" />
+
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dev-MrV&layout=compact&hide_border=true&theme=github_dark&title_color=0A66C2" />
 
 <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=Dev-MrV&hide_border=true&theme=github-dark-blue&ring=0A66C2&fire=0A66C2&currStreakLabel=0A66C2" />
 
