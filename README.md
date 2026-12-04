@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <!-- HERO -->
@@ -7,8 +8,16 @@
   <img alt="AI and computer vision, Android apps with Flutter and Kotlin, RAG and real-time web systems" src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3500&color=0A66C2&center=true&vCenter=true&width=500&lines=AI+%26+Computer+Vision;Android+Apps+with+Flutter+%26+Kotlin;RAG+%26+Real-Time+Web+Systems" />
 </p>
 
+<!-- LIVE PORTFOLIO -->
+<p align="center">
+  <a href="https://thedevmrv.cv">
+    <img alt="Visit my live portfolio" src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=DAFA9C&center=true&vCenter=true&width=500&height=45&lines=Explore+My+Portfolio;thedevmrv.cv" />
+  </a>
+</p>
+
 <!-- Portfolio, Android releases, and followers -->
 <p>
+  <a href="https://thedevmrv.cv"><img alt="Visit live portfolio" src="https://img.shields.io/badge/LIVE_PORTFOLIO-thedevmrv.cv-DAFA9C?style=for-the-badge&labelColor=0d1117&logo=googlechrome&logoColor=DAFA9C" /></a>
   <a href="https://github.com/Dev-MrV/Portfolio"><img alt="View my portfolio repository" src="https://img.shields.io/badge/Portfolio-Source-DAFA9C?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" /></a>
   <a href="#android-apps"><img alt="Browse Android apps" src="https://img.shields.io/badge/Android-Apps-3DDC84?style=for-the-badge&labelColor=0d1117&logo=android&logoColor=white" /></a>
   <a href="https://github.com/Dev-MrV?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/Dev-MrV?style=for-the-badge&color=0A66C2&labelColor=0d1117&logo=github&label=FOLLOWERS" /></a>
@@ -297,6 +306,7 @@ I’m Mrinal V, an AI engineer and full-stack developer. I work on computer visi
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-thedevmrv.cv-DAFA9C?style=for-the-badge&logo=googlechrome&logoColor=DAFA9C&labelColor=0d1117)](https://thedevmrv.cv)
 [![GitHub](https://img.shields.io/badge/GitHub-Dev--MrV-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dev-MrV)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mr_V-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrinal-v-8046963b7?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
